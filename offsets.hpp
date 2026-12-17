@@ -1,7 +1,13 @@
 #pragma once
 /* =============================================================
-/*                          Soul's Offsets                         
+/*                          rbxoffsets                         
 /* -------------------------------------------------------------
+/*  Offsets         : 1866 derived                             
+/*  Roblox Version  : version-dd5930ab197f4590                 
+/*  Client          : RobloxPlayerBeta.exe (Windows x86_64)    
+/*  Dumped At       : 00:56 16/12/2026 (GMT)                   
+/* =============================================================
+*/
 
 #include <cstdint>
 
